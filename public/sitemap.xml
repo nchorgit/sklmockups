@@ -906,6 +906,12 @@
   </url><url>
     <loc>//localhost:1313/mockups/sette/serbietes/sette-serbietes-pleures/</loc>
   </url><url>
+    <loc>//localhost:1313/mockups/sette/sfouggaria/sette-sfouggari-touli-large/</loc>
+  </url><url>
+    <loc>//localhost:1313/mockups/sette/sfouggaria/sette-sfouggari-touli-medium/</loc>
+  </url><url>
+    <loc>//localhost:1313/mockups/sette/sfouggaria/sette-sfouggari-touli-paidiko/</loc>
+  </url><url>
     <loc>//localhost:1313/mockups/sette/ntemakigiaz/sette-ygra-manthlakia-ntemakigiaz-30-temaxiwn/</loc>
   </url><url>
     <loc>//localhost:1313/mockups/sette/panes/sette-yposentona-180x90cm-15-temaxiwn/</loc>
@@ -1425,6 +1431,8 @@
     <loc>//localhost:1313/categories/%CF%83%CF%85%CF%83%CE%BA%CE%B5%CF%85%CE%B1%CF%83%CE%BC%CE%AD%CE%BD%CE%B1-%CE%BA%CF%81%CE%AD%CE%B1%CF%84%CE%B1/</loc>
   </url><url>
     <loc>//localhost:1313/categories/%CF%83%CF%86%CE%BF%CF%85%CE%B3%CE%B3%CE%AC%CF%81%CE%B9%CE%B1/</loc>
+  </url><url>
+    <loc>//localhost:1313/categories/%CF%83%CF%86%CE%BF%CF%85%CE%B3%CE%B3%CE%AC%CF%81%CE%B9%CE%B1-%CE%BC%CF%80%CE%AC%CE%BD%CE%B9%CE%BF%CF%85/</loc>
   </url><url>
     <loc>//localhost:1313/categories/%CF%83%CF%87%CE%BF%CE%BB%CE%B9%CE%BA%CE%AC-%CE%B5%CE%AF%CE%B4%CE%B7/</loc>
   </url><url>
